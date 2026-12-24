@@ -7,15 +7,14 @@ categories:
     items:
       - name: JSPS Japan
         date: "2027-02-01"
-      - name: ND Provost's PDF in Eng.
-        date: "2026-12-15"
-      - name: Harvard Environmental Fellows
+      - name: Oppenheimer Research Fellowship
         date: "2026-12-01"
-      - name: RAMI Rice
-        date: "2026-12-11"
       - name: UofT Research Excellence Postdoctoral Fellowship
-        date: "2026-12-11"
-        url: "https://www.sgs.utoronto.ca/awards/research-excellence-postdoctoral-fellows-program/"
+        date: "2027-02-04"
+        url: "https://gradstudies.engineering.utoronto.ca/prospective-students/money-matters/research-excellence-postdoctoral-fellows-program/"
+      - name: Newton International Fellowship
+        date: "2027-03-10"
+        url: "https://royalsociety.org/grants/newton-international/"
 
   - name: Admin
     color: "#ffa726"
